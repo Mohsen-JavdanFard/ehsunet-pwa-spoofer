@@ -1,4 +1,4 @@
-# 🎭 Ehsunet Mobile Spoofer
+# 🎭 Ehsunet PWA Spoofer
 
 An advanced, Manifest V3 Chrome Extension engineered to bypass strict mobile-only restrictions and orientation locks on Progressive Web Apps (PWAs). 
 
@@ -20,7 +20,7 @@ By utilizing Manifest V3's `chrome.scripting` API and executing directly within 
 *   **CSS Bypass:** Intercepts `window.matchMedia` natively to force positive responses for `orientation: portrait` queries, seamlessly bypassing UI rotation locks.
 
 ## 📦 Installation (Developer Mode)
-1. Clone this repository: `git clone https://github.com/Mohsen-JavdanFard/ehsunet-mobile-spoofer.git`
+1. Clone this repository: `git clone https://github.com/Mohsen-JavdanFard/ehsunet-pwa-spoofer.git`
 2. Open Chrome/Edge and navigate to `chrome://extensions/`.
 3. Enable **Developer mode** in the top right corner.
 4. Click **Load unpacked** and select the cloned directory.
