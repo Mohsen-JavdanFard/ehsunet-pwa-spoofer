@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Ehsunet PWA Spoofer",
+  "version": "2.0.0",
+  "description": "Bypasses mobile-only and orientation locks on modern PWAs through DOM-level Man-in-the-Middle injection.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  
+  "background": {
+    "service_worker": "background.js"
+  }
+}
